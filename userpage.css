@@ -1,0 +1,135 @@
+*{
+    background-color: rgb(6, 6, 60);
+}
+
+
+
+.input{
+    
+    color: red;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    
+}
+
+/* grouping selector */
+.nav,li{
+    
+    display: inline;
+    
+}
+
+/* class selector */
+.nav{
+    padding-left: 30px;
+    padding: bottom 7px;
+    
+
+}
+
+.main{
+    padding-left: 650px;
+    padding-top: 13px;
+    color: aliceblue;
+    
+}
+
+
+
+/* Element selector */
+li{
+    margin-left: 50px;
+    padding-top: 50px;
+}
+
+li:hover{
+    color:red;
+    cursor: pointer;
+}
+
+.wel{
+    padding-left: 30px;
+    padding-top: 70px;
+    color: red;
+}
+
+.web{
+    color: aliceblue;
+    padding-left: 30px;
+}
+
+.para{
+    color: aliceblue;
+    padding-left: 30px;
+    
+
+}
+.text{
+    
+   color: white;
+   padding-left: 800px;
+   padding-top: 45px;
+}
+
+.paras{
+    color: white;
+    padding-left: 800px;
+
+}
+.table{
+    color: white;
+    padding-left: 800px;
+    padding-bottom: 10px;
+
+}
+
+.hi{
+    padding-top: 100px;
+}
+
+.cv{
+    
+    margin-left: 800px;
+    color: white;
+    background-color: red;
+    display: inline;
+    height: 40px;
+    border-radius:5px ;
+
+}
+.cv:hover{
+    cursor: pointer;
+    color: yellow;
+
+}
+
+.icons{
+    display: flex;
+    gap: 30px;
+}
+
+.facebook{
+    color: red;
+    border-color: red;
+    padding-left: 30px;
+   
+}
+.twitter{
+    color: red;
+    border-color: red;
+    padding-left: 10px;
+    
+}
+.linkedin{
+    color: red;
+    border-color: red;
+    padding-left: 10px;
+
+}
+.insta{
+    color: red;
+    border-color: red;
+    padding-left: 10px;
+
+}

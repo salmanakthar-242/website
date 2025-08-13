@@ -1,0 +1,19 @@
+.row{
+    width: 100%;
+    display: flex;
+}
+
+.a,.b{
+    width: 50%;
+}
+
+
+.hi{
+    color: aqua;
+    background-color: black;
+}
+
+#hello{
+    color: red;
+}
+

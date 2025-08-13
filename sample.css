@@ -1,0 +1,108 @@
+*{
+    background-color: rgb(6, 6, 60);   
+}
+.all{
+    width: 100%;
+    display: flex;   
+}
+.input {
+    width: 50%;
+    color: red;
+    padding-left: 20px;
+}
+.homes{
+    width: 50%;    
+}
+.nav{
+    padding-top: 40px;
+}
+.main{   
+    padding-top: 1px;
+}
+.nav,.main,li{
+    padding-left: 10px;
+    display: flex;
+}
+li{
+     margin-left: 50px;
+    padding-top: 50px;
+}
+li:hover{
+    color:red;
+    cursor: pointer;
+}
+.full{
+    width: 100%;
+    display: flex;
+}
+.seperate{
+    width: 50%;
+}
+.imgsuit{
+    width: 50%;
+}
+.wel{
+    padding-left: 30px;
+}
+.web{
+     padding-left: 30px;
+}
+.para{
+     padding-left: 30px;
+}
+.fulll{
+    width: 100%;
+    display: flex;
+}
+.images{
+    width: 50%;
+}
+.hellos{
+    width: 50%;
+}
+.cv{
+    background-color: red;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+}
+.cv:hover{
+    color: blue;
+    cursor: pointer;
+}
+.icons{
+    display: flex;
+    gap: 30px;
+    padding-left: 40px;
+}
+i{
+    color: red;
+    border: 2px solid red;
+    border-radius: 22px;
+    padding: 5px;
+}
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+

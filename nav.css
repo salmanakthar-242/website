@@ -1,0 +1,50 @@
+/* External CSS */
+.input{
+    background-color: black;
+    color: aqua;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    
+}
+
+/* grouping selector */
+.nav,li{
+    
+    display: inline;
+    
+}
+
+/* class selector */
+.nav{
+    padding-left: 30px;
+    padding: bottom 7px;
+    
+
+}
+
+.main{
+    padding-left: 1100px;
+    padding-top: 13px;
+    
+}
+
+
+
+/* Element selector */
+li{
+    margin-left: 20px;
+    padding-top: 50px;
+}
+
+li:hover{
+    color: aliceblue;
+    cursor: pointer;
+}
+
+/* id selector */
+#mg{
+    text-align: center;
+}
+
+
